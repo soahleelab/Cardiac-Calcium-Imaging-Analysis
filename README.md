@@ -31,7 +31,10 @@ Run Calcium_Heatmap_3D.m in MATLAB.
    <img width="400" alt="color scale" src="https://github.com/user-attachments/assets/54a040b8-b108-4793-bd56-0beddc00811a" />
 
 **Output**
-: Tissue mask image, △F/F0 heatmap video, calcium transient plots, and exel analysis results.
+: Sample mask image, △F/F0 heatmap video, calcium transient plots, and exel analysis results.
+
+<img width="954" height="181" alt="result1" src="https://github.com/user-attachments/assets/bab58620-ff34-49d6-a15d-2ee1e0f4a94c" />
+
 
 ### 2. Multi-ROI Calcium Transient Analysis
 Run Calcium_MultiROI_Analysis.m in MATLAB.
@@ -44,3 +47,6 @@ Run Calcium_MultiROI_Analysis.m in MATLAB.
 
 **Output**
 : ROI selection images, individual and overlaid △F/F0 traces, and excel files containing calcium cycling frequency, cycle duration, peak amplitude, and temporal parameters.
+
+<img width="1071" height="627" alt="result2" src="https://github.com/user-attachments/assets/d206fb0f-dc2f-4f34-9dfe-75e1b07c5090" />
+
