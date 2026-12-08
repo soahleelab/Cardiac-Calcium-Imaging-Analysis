@@ -1,5 +1,5 @@
 # Cardiac-Calcium-Imaging-Analysis
-MATLAB-based clacium heatmap visualization and multi-ROI calcium transient analysis for fluorescence recordings of 3D cardiac models, including spheroids and organoids.
+MATLAB-based calcium heatmap visualization and multi-ROI calcium transient analysis for fluorescence recordings of 3D cardiac models, including spheroids and organoids.
 This repository provides two independent MATLAB scripts:
 
 **1. 3D calcium heatmap analysis** — defines the sample boundary and generates time-resolved, pixel-wise △F/F0 heatmaps.
@@ -31,7 +31,7 @@ Run Calcium_Heatmap_3D.m in MATLAB.
    <img width="400" alt="color scale" src="https://github.com/user-attachments/assets/54a040b8-b108-4793-bd56-0beddc00811a" />
 
 **Output**
-: Sample mask image, △F/F0 heatmap video, calcium transient plots, and exel analysis results.
+: Sample mask image, △F/F0 heatmap video, calcium transient plots, and Excel analysis results.
 
 <img width="954" height="181" alt="result1" src="https://github.com/user-attachments/assets/bab58620-ff34-49d6-a15d-2ee1e0f4a94c" />
 
@@ -46,7 +46,7 @@ Run Calcium_MultiROI_Analysis.m in MATLAB.
 4. The script automatically generates △F/F0  traces and quantifies calcium transient parameters.
 
 **Output**
-: ROI selection images, individual and overlaid △F/F0 traces, and excel files containing calcium cycling frequency, cycle duration, peak amplitude, and temporal parameters.
+: ROI selection images, individual and overlaid △F/F0 traces, and Excel files containing calcium cycling frequency, cycle duration, peak amplitude, and temporal parameters.
 
 <img width="1071" height="627" alt="result2" src="https://github.com/user-attachments/assets/d206fb0f-dc2f-4f34-9dfe-75e1b07c5090" />
 
